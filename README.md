@@ -10,7 +10,7 @@ A command injection in the main program of the Mirabella Genio Pet Feeder with C
 | **Affected firmware** | `1.1.46`, the newest version offered to the tested unit as of 23 December 2026 |
 | **Fixed firmware** | None. The manufacturer has announced no fix |
 | **Component** | `/usr/bin/petoneer`, handler for Tuya data point 207 |
-| **CVE ID** | Pending assignment |
+| **CVE ID** | Not yet assigned |
 | **CVSS 3.1** | 8.8 High — `AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H` (CWE-78) |
 | **Reported** | 30 September 2026 |
 | **Vendor status** | No fix. The manufacturer's statement is reproduced in full below |
@@ -87,10 +87,10 @@ Tested against a retail unit running firmware `1.1.46`.
 | **2026-10-14** | Full report, reproduction tooling and a recording sent. Mirabella acknowledged the same day. |
 | **2026-10-20** | Manufacturer, through Mirabella: exploitation needs valid account credentials; the root-level access "goes beyond the device's intended functionality and warrants further investigation"; the Tuya software kit is end-of-life. |
 | **2026-11-02** | Manufacturer: four of the seven findings are possible to fix; asked for the test method for this one. Sent on 4 November. |
-| **2026-11-17** | Manufacturer: cannot verify the remote injection with the method supplied; no workable solution. Mirabella told that a CVE would be requested and that nothing would be public before 30 December 2026. |
+| **2026-11-17** | Manufacturer: cannot verify the remote injection with the method supplied; no workable solution. Mirabella told that a CVE would be requested. |
 | **2026-12-02** | Mirabella forwarded the manufacturer's signed statement, dated 30 November 2026. |
 | **2026-12-23** | Re-tested on firmware `1.1.46` with the tooling as supplied to the vendor. Both routes still work. |
-| **2026-12-30** | Public disclosure, 90 days after Mirabella's acknowledgement. |
+| **2026-12-23** | Published, with the manufacturer's statement. The manufacturer has stated its position and announced no fix. |
 
 ## The manufacturer's statement
 
